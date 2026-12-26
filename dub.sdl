@@ -1,0 +1,7 @@
+name "neko-integration-foundation"
+description "Transport-independent, policy-gated integration coordination"
+license "Apache-2.0"
+targetType "library"
+sourcePaths "source"
+importPaths "source"
+dependency "uim-foundation:core" version="==0.2.0"
